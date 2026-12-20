@@ -3,7 +3,7 @@
 
 package:
   name: r-bradleyterry2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 71f74bfb71a49ea52f00969c72717fb1e801a4b53e5339027fdc57661e72433f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
